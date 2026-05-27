@@ -1,0 +1,140 @@
+Command: /home/akhe/.espressif/python_env/idf6.0_py3.13_env/bin/python /home/akhe/development/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build/ethernet_basic.elf /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build/bootloader/bootloader.elf -m '/home/akhe/.espressif/python_env/idf6.0_py3.13_env/bin/python' '/home/akhe/development/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 12 2026 20:21:51[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (28) boot: chip revision: v1.0[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (61) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0fe18h ( 65048) map[0m
+[0;32mI (108) esp_image: segment 1: paddr=0001fe40 vaddr=3ffb0000 size=001d8h (   472) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=00020020 vaddr=400d0020 size=2ae14h (175636) map[0m
+[0;32mI (175) esp_image: segment 3: paddr=0004ae3c vaddr=3ffb01d8 size=02998h ( 10648) load[0m
+[0;32mI (179) esp_image: segment 4: paddr=0004d7dc vaddr=40080000 size=0b8ach ( 47276) load[0m
+[0;32mI (199) esp_image: segment 5: paddr=00059090 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (205) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (205) boot: Disabling RNG early entropy source...[0m
+[0;32mI (217) cpu_start: Multicore app[0m
+[0;32mI (226) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (226) cpu_start: Pro cpu start user code[0m
+[0;32mI (226) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (228) app_init: Application information:[0m
+[0;32mI (231) app_init: Project name:     ethernet_basic[0m
+[0;32mI (236) app_init: App version:      Reversion-A-34-g52cffb3-dirty[0m
+[0;32mI (242) app_init: Compile time:     May 12 2026 20:22:15[0m
+[0;32mI (247) app_init: ELF file SHA256:  da6f32d30...[0m
+[0;32mI (251) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (255) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (259) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (263) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (267) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (273) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (278) heap_init: At 3FFB3F28 len 0002C0D8 (176 KiB): DRAM[0m
+[0;32mI (283) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (289) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (294) heap_init: At 4008B8AC len 00014754 (81 KiB): IRAM[0m
+[0;33mW (301) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (313) spi_flash: detected chip: generic[0m
+[0;32mI (316) spi_flash: flash io: dio[0m
+[0;32mI (321) main_task: Started on CPU0[0m
+[0;32mI (331) main_task: Calling app_main()[0m
+[0;32mI (381) esp_eth.netif.netif_glue: cc:50:e3:80:10:bf[0m
+[0;32mI (381) esp_eth.netif.netif_glue: ethernet attached to netif[0m
+[0;32mI (2181) main_task: Returned from app_main()[0m
+[0;32mI (2181) eth_basic_example: Ethernet Started[0m
+[0;32mI (2181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (2181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (3231) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3231) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (3231) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (3231) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (3231) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (3241) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (3241) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (80181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (82181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (82181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (83181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (83181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (83181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (83181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (83191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (83191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (83191) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (134181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (136181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (136181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (137181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (137181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (137181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (137181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (137191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (137191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (137191) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (182181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (186181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (186181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (187181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (187181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (187181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (187181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (187191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (187191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (187191) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (192181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (194181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (194181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (195181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (195181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (195181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (195181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (195191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (195191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (195191) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (212181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (214181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (214181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (215181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (215181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (215181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (215181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (215191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (215191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (215191) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (276181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (278181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (278181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (279181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (279181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (279181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (279181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (279191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (279191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (279191) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (326181) eth_basic_example: Ethernet Link Down[0m
+[0;32mI (328181) eth_basic_example: Ethernet Link Up[0m
+[0;32mI (328181) eth_basic_example: Ethernet HW Addr cc:50:e3:80:10:bf[0m
+[0;32mI (329181) esp_netif_handlers: eth ip: 192.168.1.104, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (329181) eth_basic_example: Ethernet Got IP Address[0m
+[0;32mI (329181) eth_basic_example: ~~~~~~~~~~~[0m
+[0;32mI (329181) eth_basic_example: ETHIP:192.168.1.104[0m
+[0;32mI (329191) eth_basic_example: ETHMASK:255.255.255.0[0m
+[0;32mI (329191) eth_basic_example: ETHGW:192.168.1.1[0m
+[0;32mI (329191) eth_basic_example: ~~~~~~~~~~~[0m

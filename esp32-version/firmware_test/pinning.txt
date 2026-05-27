@@ -1,0 +1,12 @@
+ 
+    +3.3V   Red
+    GND     Black
+ 
+    pins.gpio25, // rx0     Blå
+    pins.gpio26, // rx1     Grön    
+    pins.gpio27, // crs dv  Grön
+    pins.gpio23, // mdc     Grön
+    pins.gpio22, // tx1     Blå
+    pins.gpio21, // tx en   Grön
+    pins.gpio19, // tx0     Blå
+    pins.gpio18, // mdio    Gul

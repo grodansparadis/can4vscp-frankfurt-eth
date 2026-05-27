@@ -1,0 +1,29 @@
+Command: cmake -G Unix Makefiles -B /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/akhe/.espressif/python_env/idf6.0_py3.13_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False -DCCACHE_ENABLE=False /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test
+CMake Warning at /home/akhe/development/esp/esp-idf/tools/cmake/build.cmake:695 (message):
+Call Stack (most recent call first):
+  /home/akhe/development/esp/esp-idf/tools/cmake/project.cmake:773 (idf_build_process)
+  CMakeLists.txt:8 (project)
+
+
+Configuration Report               
+ ───────────────────────────────── 
+   Parser Version: 1               
+   Verbosity: default              
+   Defaults policy: sdkconfig      
+   Status: Finished successfully   
+                                   
+ ───────────────────────────────── 
+CMake Warning at /home/akhe/development/esp/esp-idf/tools/cmake/project.cmake:786 (message):
+  Missing kconfig option.  Re-run the build process...
+Call Stack (most recent call first):
+  CMakeLists.txt:8 (project)
+
+
+Configuration Report               
+ ───────────────────────────────── 
+   Parser Version: 1               
+   Verbosity: default              
+   Defaults policy: sdkconfig      
+   Status: Finished successfully   
+                                   
+ ───────────────────────────────── 

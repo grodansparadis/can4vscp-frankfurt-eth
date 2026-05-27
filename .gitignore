@@ -125,3 +125,7 @@
 /pic-version/eagle/old2/*.s#2
 /pic-version/eagle/old2/*.s#3
 pic-version/kicad/frankfurt_eth_pic-backups/
+
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md

@@ -1,0 +1,7 @@
+History Frankfurt-eth (esp32/poe)
+=================================
+
+260512 - AKHE - Added pulldown on ethernet oscillator enable.
+260512 - AKHE - Added buttons.
+260512 - AKHE - Added ESD protection diod to RESET
+230306 - AKHE - Beginning of history

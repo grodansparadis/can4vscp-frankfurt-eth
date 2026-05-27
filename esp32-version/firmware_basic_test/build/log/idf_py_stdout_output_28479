@@ -1,0 +1,69 @@
+Command: cmake -G Unix Makefiles -B /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/akhe/.espressif/python_env/idf6.0_py3.13_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False -DCCACHE_ENABLE=False /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test
+-- Component directory /home/akhe/development/esp/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - ON
+-- Building ESP-IDF components for target esp32
+NOTICE: Processing 3 dependencies:
+NOTICE: [1/3] espressif/ethernet_init (1.3.0)
+NOTICE: [2/3] espressif/ip101 (1.0.0)
+NOTICE: [3/3] idf (6.0.1)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/sdkconfig
+Loading defaults file /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/sdkconfig.defaults...
+NOTICE: Skipping optional dependency: espressif/ch390
+NOTICE: Skipping optional dependency: espressif/dm9051
+NOTICE: Skipping optional dependency: espressif/dp83848
+NOTICE: Skipping optional dependency: espressif/enc28j60
+NOTICE: Skipping optional dependency: espressif/ksz80xx
+NOTICE: Skipping optional dependency: espressif/ksz8851snl
+NOTICE: Skipping optional dependency: espressif/lan865x
+NOTICE: Skipping optional dependency: espressif/lan867x
+NOTICE: Skipping optional dependency: espressif/lan87xx
+NOTICE: Skipping optional dependency: espressif/rtl8201
+NOTICE: Skipping optional dependency: espressif/w5500
+NOTICE: Processing 3 dependencies:
+NOTICE: [1/3] espressif/ethernet_init (1.3.0)
+NOTICE: [2/3] espressif/ip101 (1.0.0)
+NOTICE: [3/3] idf (6.0.1)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+NOTICE: Skipping optional dependency: espressif/ch390
+NOTICE: Skipping optional dependency: espressif/dm9051
+NOTICE: Skipping optional dependency: espressif/dp83848
+NOTICE: Skipping optional dependency: espressif/enc28j60
+NOTICE: Skipping optional dependency: espressif/ksz80xx
+NOTICE: Skipping optional dependency: espressif/ksz8851snl
+NOTICE: Skipping optional dependency: espressif/lan865x
+NOTICE: Skipping optional dependency: espressif/lan867x
+NOTICE: Skipping optional dependency: espressif/lan87xx
+NOTICE: Skipping optional dependency: espressif/rtl8201
+NOTICE: Skipping optional dependency: espressif/w5500
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/sdkconfig
+Loading defaults file /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/sdkconfig.defaults...
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "ethernet_basic" version: Reversion-A-34-g52cffb3-dirty
+-- Setting up mbedtls configuration
+-- Linkage type is PUBLIC
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+--   -> Preprocessing .in script: /home/akhe/development/esp/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Preprocessing .in script: /home/akhe/development/esp/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Applying ldgen processing: /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libc-funcs.ld
+-- Adding linker script /home/akhe/development/esp/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Components: app_update bootloader bootloader_support cxx efuse esp_app_format esp_blockdev esp_bootloader_format esp_common esp_driver_dma esp_driver_gpio esp_driver_spi esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_hal_ana_conv esp_hal_clock esp_hal_dma esp_hal_gpio esp_hal_gpspi esp_hal_i2s esp_hal_mspi esp_hal_pmu esp_hal_rtc_timer esp_hal_security esp_hal_timg esp_hal_touch_sens esp_hal_uart esp_hal_usb esp_hal_wdt esp_hw_support esp_libc esp_mm esp_netif esp_netif_stack esp_partition esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_usb_cdc_rom_console espressif__ethernet_init espressif__ip101 esptool_py freertos hal heap log lwip main mbedtls partition_table pthread soc spi_flash vfs xtensa
+-- Component paths: /home/akhe/development/esp/esp-idf/components/app_update /home/akhe/development/esp/esp-idf/components/bootloader /home/akhe/development/esp/esp-idf/components/bootloader_support /home/akhe/development/esp/esp-idf/components/cxx /home/akhe/development/esp/esp-idf/components/efuse /home/akhe/development/esp/esp-idf/components/esp_app_format /home/akhe/development/esp/esp-idf/components/esp_blockdev /home/akhe/development/esp/esp-idf/components/esp_bootloader_format /home/akhe/development/esp/esp-idf/components/esp_common /home/akhe/development/esp/esp-idf/components/esp_driver_dma /home/akhe/development/esp/esp-idf/components/esp_driver_gpio /home/akhe/development/esp/esp-idf/components/esp_driver_spi /home/akhe/development/esp/esp-idf/components/esp_driver_uart /home/akhe/development/esp/esp-idf/components/esp_driver_usb_serial_jtag /home/akhe/development/esp/esp-idf/components/esp_eth /home/akhe/development/esp/esp-idf/components/esp_event /home/akhe/development/esp/esp-idf/components/esp_hal_ana_conv /home/akhe/development/esp/esp-idf/components/esp_hal_clock /home/akhe/development/esp/esp-idf/components/esp_hal_dma /home/akhe/development/esp/esp-idf/components/esp_hal_gpio /home/akhe/development/esp/esp-idf/components/esp_hal_gpspi /home/akhe/development/esp/esp-idf/components/esp_hal_i2s /home/akhe/development/esp/esp-idf/components/esp_hal_mspi /home/akhe/development/esp/esp-idf/components/esp_hal_pmu /home/akhe/development/esp/esp-idf/components/esp_hal_rtc_timer /home/akhe/development/esp/esp-idf/components/esp_hal_security /home/akhe/development/esp/esp-idf/components/esp_hal_timg /home/akhe/development/esp/esp-idf/components/esp_hal_touch_sens /home/akhe/development/esp/esp-idf/components/esp_hal_uart /home/akhe/development/esp/esp-idf/components/esp_hal_usb /home/akhe/development/esp/esp-idf/components/esp_hal_wdt /home/akhe/development/esp/esp-idf/components/esp_hw_support /home/akhe/development/esp/esp-idf/components/esp_libc /home/akhe/development/esp/esp-idf/components/esp_mm /home/akhe/development/esp/esp-idf/components/esp_netif /home/akhe/development/esp/esp-idf/components/esp_netif_stack /home/akhe/development/esp/esp-idf/components/esp_partition /home/akhe/development/esp/esp-idf/components/esp_pm /home/akhe/development/esp/esp-idf/components/esp_psram /home/akhe/development/esp/esp-idf/components/esp_ringbuf /home/akhe/development/esp/esp-idf/components/esp_rom /home/akhe/development/esp/esp-idf/components/esp_security /home/akhe/development/esp/esp-idf/components/esp_stdio /home/akhe/development/esp/esp-idf/components/esp_system /home/akhe/development/esp/esp-idf/components/esp_timer /home/akhe/development/esp/esp-idf/components/esp_usb_cdc_rom_console /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/managed_components/espressif__ethernet_init /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/managed_components/espressif__ip101 /home/akhe/development/esp/esp-idf/components/esptool_py /home/akhe/development/esp/esp-idf/components/freertos /home/akhe/development/esp/esp-idf/components/hal /home/akhe/development/esp/esp-idf/components/heap /home/akhe/development/esp/esp-idf/components/log /home/akhe/development/esp/esp-idf/components/lwip /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/main /home/akhe/development/esp/esp-idf/components/mbedtls /home/akhe/development/esp/esp-idf/components/partition_table /home/akhe/development/esp/esp-idf/components/pthread /home/akhe/development/esp/esp-idf/components/soc /home/akhe/development/esp/esp-idf/components/spi_flash /home/akhe/development/esp/esp-idf/components/vfs /home/akhe/development/esp/esp-idf/components/xtensa
+-- Configuring done (21.8s)
+-- Generating done (1.7s)
+-- Build files have been written to: /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build

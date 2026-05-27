@@ -1,0 +1,63 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"/home/akhe/development/esp/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/core/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 186,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 193,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"esp-idf/mbedtls/mbedtls/tf-psa-crypto/core/libtfpsacrypto.a"
+			],
+			"targetId" : "tfpsacrypto::@a178143d93fb03652d8f",
+			"targetIndex" : 99,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"esp-idf/mbedtls/mbedtls/tf-psa-crypto/core/libtfpsacrypto.a"
+			],
+			"targetId" : "tfpsacrypto::@a178143d93fb03652d8f",
+			"targetIndex" : 99,
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/core",
+		"source" : "/home/akhe/development/esp/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/core"
+	}
+}

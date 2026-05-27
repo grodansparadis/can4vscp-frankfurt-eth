@@ -1,0 +1,9 @@
+Command: cmake -G Unix Makefiles -B /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/akhe/.espressif/python_env/idf6.0_py3.13_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test
+Configuration Report               
+ ───────────────────────────────── 
+   Parser Version: 1               
+   Verbosity: default              
+   Defaults policy: sdkconfig      
+   Status: Finished successfully   
+                                   
+ ───────────────────────────────── 

@@ -51,7 +51,23 @@
         "silk_text_upright": false,
         "zones": {
           "45_degree_only": false,
-          "min_clearance": 0.508
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.508,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.508,
+          "min_island_area": 10.0,
+          "min_thickness": 0.254,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.508,
+          "thermal_relief_spoke_width": 0.508
         }
       },
       "diff_pair_dimensions": [
@@ -61,7 +77,56 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|107000000|50000000|f79f4c0a-fb8e-424a-9f10-1923d498edb6|90a74b06-94cf-4b2b-9428-8f62d4072b97",
+          ""
+        ],
+        [
+          "silk_edge_clearance|125240000|50000000|f79f4c0a-fb8e-424a-9f10-1923d498edb6|ae1b8ef9-4ad8-440f-990a-b8c949d10f38",
+          ""
+        ],
+        [
+          "starved_thermal|100810000|96270000|85feacf4-07d3-4718-a2fd-a3c074826327|199a9966-7372-4619-b596-bcca3f58d009|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|119330000|94590000|85feacf4-07d3-4718-a2fd-a3c074826327|12377f6e-7c1f-43df-93e2-ab9dc6db0d6d|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|119330000|94590000|a12614d4-389d-4ef1-bf9e-20fbdabebae7|12377f6e-7c1f-43df-93e2-ab9dc6db0d6d|B.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|119330000|96590000|85feacf4-07d3-4718-a2fd-a3c074826327|69e7706e-f242-49e0-95fa-6a276d42cd4e|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|121330000|94590000|85feacf4-07d3-4718-a2fd-a3c074826327|23e4d3eb-375e-4c35-9fc0-65f9c40258cf|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|121330000|96590000|85feacf4-07d3-4718-a2fd-a3c074826327|f74782a2-1391-4541-b3e1-7bac91479f77|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|122000000|106670000|85feacf4-07d3-4718-a2fd-a3c074826327|7a146722-50cb-4376-a47b-cf024e91cce9|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|125305000|112520000|85feacf4-07d3-4718-a2fd-a3c074826327|ccc2988f-ae09-43ae-a331-eb9544f6f1c4|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "starved_thermal|133210000|53680000|85feacf4-07d3-4718-a2fd-a3c074826327|13782a93-089a-4578-a89b-36b521aed258|F.Cu",
+          "OK on top layer"
+        ],
+        [
+          "unconnected_items|121580000|93652500|F.Cu|4|89bc53fa-282c-41a3-9ad2-ee089d10cb4a|4c7a8488-6a9c-4b22-b4ca-141992f8f0c3",
+          "Caps on different power pins"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -202,6 +267,7 @@
       "track_widths": [
         0.0,
         0.0,
+        0.127,
         0.2,
         0.3,
         0.5,
@@ -249,7 +315,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "A"
+      "sch_revision": "C"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -507,7 +573,7 @@
       {
         "bus_width": 12,
         "clearance": 0.2,
-        "diff_pair_gap": 0.25,
+        "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
@@ -536,7 +602,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

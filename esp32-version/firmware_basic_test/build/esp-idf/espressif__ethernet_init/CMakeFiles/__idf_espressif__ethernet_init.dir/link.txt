@@ -1,0 +1,2 @@
+/home/akhe/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-ar qc libespressif__ethernet_init.a CMakeFiles/__idf_espressif__ethernet_init.dir/ethernet_init.c.obj
+/home/akhe/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-ranlib libespressif__ethernet_init.a

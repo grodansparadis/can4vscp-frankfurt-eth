@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "esp-idf/esp_hal_pmu",
+		"source" : "/home/akhe/development/esp/esp-idf/components/esp_hal_pmu"
+	}
+}

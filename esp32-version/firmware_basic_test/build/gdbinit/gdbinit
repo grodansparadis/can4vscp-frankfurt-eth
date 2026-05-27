@@ -1,0 +1,2 @@
+source /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build/gdbinit/symbols
+source /home/akhe/development/VSCP/can4vscp-frankfurt-eth/esp32-version/firmware_basic_test/build/gdbinit/connect

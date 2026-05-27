@@ -1,0 +1,2 @@
+/home/akhe/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-ar qc libesp_hal_i2s.a CMakeFiles/__idf_esp_hal_i2s.dir/i2s_hal.c.obj CMakeFiles/__idf_esp_hal_i2s.dir/esp32/i2s_periph.c.obj
+/home/akhe/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-ranlib libesp_hal_i2s.a

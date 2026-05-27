@@ -1,0 +1,75 @@
+# Testing ESP32 Ethernet support with the LAN8720 PHY
+
+![](./images/IMG_20260512_083536_314.jpg)
+
+
+
+This is a simple test program to verify that the ESP32 Ethernet support works with the LAN8720 PHY. 
+It is based on the ESP-IDF Ethernet example, but with some modifications to enable the oscillator on 
+the Ethernet daughter board.
+
+I use the ESP32-DevKitC-1 with the LAN8720 Ethernet daughter board, which is available from various suppliers. 
+
+![](./images/80eeeaff-2363-443a-ab60-cf820438bdf8~1.jpg)
+
+The Ethernet daughter board is connected to the ESP32-DevKitC-1 using the following pinout:
+
+ESP32-DevKitC-1 | LAN8720 Ethernet Daughter Board
+-----------------|-------------------------------
+GPIO17 | PHY_POWER   : ENABLE (connected to the enable pin of the oscillator on the Ethernet daughter board) - 4k7 Pulldown
+GPIO22 | EMAC_TXD1   : TX1
+GPIO19 | EMAC_TXD0   : TX0
+GPIO21 | EMAC_TX_EN  : TX_EN
+GPIO26 | EMAC_RXD1   : RX1
+GPIO25 | EMAC_RXD0   : RX0
+GPIO27 | EMAC_RX_DV  : CRS
+GPIO00 | EMAC_TX_CLK : nINT/REFCLK (50MHz) CLK_IN (connected to the output of the oscillator on the Ethernet daughter board) - 4k7 Pullup
+GPIO23 | SMI_MDC     : MDC
+GPIO18 | SMI_MDIO    : MDIO
+GND    | GND
+3.3V   | 3.3V
+
+![](./images/b07ad562-bbc3-4e4b-b68d-df2f423fa1d2~1_wire.png)
+
+There is a NC pin on the Ethernet daughter board connector that is not connected to anything. Connect a wire from
+this pin to the enable pin of the oscillator on the Ethernet daughter board. The oscillator is required for the 
+Ethernet interface to work but we need to be able to disable it when the system is starting up to prevent it from
+entering boot mode. This is because the clock is connected to GPIO0, which is used for boot mode selection. 
+By connecting the enable pin of the oscillator to GPIO17, we can control when the oscillator is enabled and 
+ensure that it is disabled during boot and early startup. Once the system is up and running, we can enable 
+the oscillator by setting GPIO17 high, and then initialized Ethernet, which allows the Ethernet interface to function properly.
+
+To force the oscillator enable signal to low a 4K7 restistor should also be connected from GPIO17 to GND. 
+This ensures that the oscillator is disabled during boot and early startup, preventing the system from 
+entering boot mode due to the clock signal on GPIO0.
+
+If you are using a different ESP32 board or Ethernet daughter board, you may need to adjust the pinout 
+accordingly and make sure there is a pullup and a capacitor on ENABLE pin.
+
+
+## To build and flash the firmware, follow these steps:
+
+1. Install the ESP-IDF development environment by following the instructions on the ESP-IDF website: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html
+2. Clone this repository and navigate to the `firmware_basic_test` directory.
+3. Build the firmware using the following command:
+   ```
+   idf.py build
+   ```
+4. Flash the firmware to the ESP32 using the following command:
+   ```
+   idf.py flash
+   ```
+5. Monitor the output using the following command:
+   ```
+   idf.py monitor
+   ```  
+![](./images/debug_output.png)
+
+You should see output indicating that the Ethernet interface has been initialized and is connected.
+You can also verify that the ESP32 has obtained an IP address by looking for a message like "Ethernet Link Up" followed by "IPv4 event: GOT_IP".
+Note: Make sure that the Ethernet cable is connected to the LAN8720 Ethernet daughter board and that the other end is connected to a network switch or router.
+
+## References
+* https://github.com/Zelmoghazy/esp32-ethernet-lan8720
+* https://sautter.com/blog/ethernet-on-esp32-using-lan8720/
+* https://components.espressif.com/components/espressif/ethernet_init/versions/1.3.0/readme

@@ -5,9 +5,9 @@
 	(uuid "3a87b55f-ce59-42a6-8e4e-45f7d5550479")
 	(paper "A4")
 	(title_block
-		(title "Frankfurt Eth")
+		(title "CAN4VSCP Frankfurt Eth.")
 		(date "2023-03-03")
-		(rev "C")
+		(rev "D")
 		(company "Grodans Paradis AB")
 		(comment 1 "http://www.vscp.org")
 	)

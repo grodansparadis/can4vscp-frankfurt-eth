@@ -5,9 +5,9 @@
 	(uuid "0cdcef9e-2e6f-4744-a2d2-25eab8d7b5ce")
 	(paper "A4")
 	(title_block
-		(title "Frankfurt Eth")
+		(title "CAN4VSCP Frankfurt Eth.")
 		(date "2023-03-03")
-		(rev "C")
+		(rev "D")
 		(company "Grodans Paradis AB")
 		(comment 1 "http://www.vscp.org")
 	)
@@ -9091,7 +9091,7 @@
 		(at 21.59 189.23 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
@@ -9143,17 +9143,6 @@
 			)
 		)
 		(property "Description" "Open Hardware logo, small"
-			(at 21.59 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 21.59 189.23 0)
 			(hide yes)
 			(show_name no)

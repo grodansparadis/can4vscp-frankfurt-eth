@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.3"
     },
-    "CreationDate": "2026-05-27T22:21:12+02:00"
+    "CreationDate": "2026-07-30T20:22:32+02:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "frakfurt_eth",
       "GUID": "6672616b-6675-4727-945f-6574682e6b69",
-      "Revision": "rev?"
+      "Revision": "D"
     },
     "Size": {
       "X": 42.2,

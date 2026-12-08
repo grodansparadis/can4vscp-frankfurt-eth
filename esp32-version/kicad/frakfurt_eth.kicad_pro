@@ -123,7 +123,7 @@
           "OK on top layer"
         ],
         [
-          "unconnected_items|121580000|93652500|F.Cu|4|89bc53fa-282c-41a3-9ad2-ee089d10cb4a|4c7a8488-6a9c-4b22-b4ca-141992f8f0c3",
+          "unconnected_items|121580000|93652500|F.Cu|4|89bc53fa-282c-41a3-9ad2-ee089d10cb4a|6b52bc5e-f614-46da-b864-7e30397cbcd2",
           "Caps on different power pins"
         ]
       ],
@@ -205,8 +205,8 @@
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.5,
-        "min_microvia_diameter": 0.25,
-        "min_microvia_drill": 0.15,
+        "min_microvia_diameter": 0.45,
+        "min_microvia_drill": 0.2,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.5,

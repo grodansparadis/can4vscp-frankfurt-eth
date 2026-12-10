@@ -51,11 +51,8 @@ Prototype PCB's for this project has been sponsored by [PCBWay](https://www.pcbw
 ![](./images/frankfurt_esp32_eth_rev_a_front3.png)
 
 <hr>
-Please support the <a href="http://www.vscp.org">VSCP development</a>. The best way to support the project is 
-to buy something from the <a href="http://www.frogshop.se">FrogShop</a>. If you want to contribute money use the button
+Please support the <a href="http://www.vscp.org">VSCP development</a>. If you want to contribute money use the button
  at the end of the <a href="http://www.vscp.org">VSCP sites</a> start page.
-
-Visit our <a href="http://www.vscp.org/wiki/doku.php/sponsors">sponsor page</a> for all options.
 
 <hr>
 

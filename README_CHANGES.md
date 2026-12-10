@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Documentation: replaced dead links
 - No changes since the last release.
 
 ## D - 2026-07-30

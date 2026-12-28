@@ -2,6 +2,8 @@
 
 ![](images/frankfurt_esp32_eth_rev_a_front_flat.png)
 
+**Documentation:** <https://docs.vscp.org/>
+
 This work is based on original work done [here](https://github.com/nuclearcat/ESP32ETH). 
 
 **Frankfurt Eth** is a tcp/ip and MQTT CAN4VSCP gateway. The module is available in two versions. One without PoE and and one with PoE.

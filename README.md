@@ -60,7 +60,7 @@ Please support the <a href="http://www.vscp.org">VSCP development</a>. If you wa
 
 Part of the VSCP Project.
 
-Copyright 2018-2026 © Åke Hedman, (Grodans Paradis AB)[https://www.grodansparadis.com]
+Copyright 2018-2027 © Åke Hedman, (Grodans Paradis AB)[https://www.grodansparadis.com]
 
 <hr>
 
